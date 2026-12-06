@@ -6,9 +6,24 @@
   <title>Kistenfinder von Kartonfährte</title>
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="stylesheet" href="style.css">
+  <script defer src="demo.js"></script>
 </head>
 <body>
   <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+  <section class="consent" aria-label="Cookie-Einstellungen (Demo)" data-consent hidden>
+    <div class="wrap consent-row">
+      <div class="consent-text">
+        <p><strong>Cookies und Statistik (Demo)</strong></p>
+        <p>Das ist ein simulierter Cookie-Banner. Ihre Auswahl wird nicht gespeichert. Mehr dazu in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
+        <p role="status" data-consent-status></p>
+      </div>
+      <div class="consent-actions" data-consent-actions>
+        <button class="button" type="button" data-choice="notwendig">Nur notwendige</button>
+        <button class="button" type="button" data-choice="statistik">Statistik erlauben</button>
+      </div>
+      <button class="button" type="button" data-consent-close hidden>Hinweis schließen</button>
+    </div>
+  </section>
   <header class="site-header">
     <div class="wrap header-row">
       <a class="brand" href="index.html"><img src="images/bildmarke.png" width="44" height="30" alt=""><span>Kistenfinder<small>von Kartonfährte</small></span></a>

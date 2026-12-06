@@ -46,6 +46,12 @@ h2 { font-size: clamp(1.45rem, 3vw, 2rem); margin-block-end: .65rem; }
 .wrap { width: min(100% - 2rem, 72rem); margin-inline: auto; }
 .skip { position: absolute; top: .5rem; left: .5rem; transform: translateY(-160%); padding: .5rem .75rem; background: var(--white); z-index: 1; }
 .skip:focus { transform: none; }
+.consent { background: var(--lavender); border-bottom: 2px solid var(--ink); }
+.consent-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding-block: 1rem; }
+.consent-text { max-width: 60ch; }
+.consent p { margin: 0 0 .35rem; }
+.consent-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.consent-actions[hidden], .consent-row > [hidden] { display: none; }
 .site-header { border-bottom: 2px solid var(--ink); }
 .header-row, .footer-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; padding-block: .85rem; }
 .brand { display: inline-flex; align-items: center; gap: .65rem; padding-block: .35rem; color: var(--ink); font-weight: 850; text-decoration: none; line-height: 1.15; }
