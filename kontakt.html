@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt | Kistenfinder von Kartonfährte</title>
+  <meta name="description" content="Kontakt zur Kartonfährte Software OG: E-Mail, Anschrift und Kontaktformular.">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html"><img src="images/bildmarke.png" width="44" height="30" alt=""><span>Kistenfinder<small>von Kartonfährte</small></span></a>
+      <nav aria-label="Hauptnavigation"><ul><li><a href="index.html">Shop</a></li><li><a href="ueber-uns.html">Über uns</a></li><li><a href="kontakt.html" aria-current="page">Kontakt</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="inhalt" tabindex="-1">
+  <div class="wrap"><div class="prose">
+<h1 id="kontaktformular">Kontakt</h1>
+<dl class="data-list">
+<dt>E-Mail</dt><dd><a href="mailto:hallo@kartonfaehrte.example">hallo@kartonfaehrte.example</a></dd>
+<dt>Anschrift</dt><dd>Kartonfährte Software OG<br>Musterweg 4<br>1100 Wien, Österreich</dd>
+<dt>Antwortzeit</dt><dd>In der Regel innerhalb von zwei Werktagen.</dd>
+</dl>
+<h2>Nachricht schreiben</h2>
+<p>Verwenden Sie im Formular ausgedachte Angaben. Das Formular verschickt keine Nachrichten.</p>
+<form class="demo-controls" hidden data-demo data-status="kontakt-status" data-confirmation="Die Testnachricht wurde geprüft. Es wurde keine Nachricht versendet." novalidate>
+<label for="mail">E-Mail-Adresse (Pflichtfeld)</label><input id="mail" type="email" required autocomplete="email" spellcheck="false" aria-describedby="mail-fehler">
+<p id="mail-fehler" class="field-error" hidden></p>
+<label for="nachricht">Nachricht (Pflichtfeld)</label><textarea id="nachricht" required maxlength="2000" aria-describedby="nachricht-fehler"></textarea>
+<p id="nachricht-fehler" class="field-error" hidden></p>
+<button class="button" type="submit">Testnachricht prüfen</button>
+</form>
+<p id="kontakt-status" class="status" role="status" tabindex="-1"></p>
+<noscript><p>Das Kontaktformular benötigt JavaScript. Schreiben Sie uns alternativ eine E-Mail.</p></noscript>
+<p>Was mit Ihren Angaben geschieht, steht in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+</div></div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>Webshop-Demo · TU Wien</p>
+      <nav aria-label="Rechtliche Informationen"><ul><li><a href="lizenz.html">Lizenz</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="impressum.html">Impressum</a></li><li><a href="barrierefreiheit.html">Barrierefreiheit</a></li></ul></nav>
+    </div>
+  </footer>
+</body>
+</html>
